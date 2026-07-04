@@ -22,11 +22,11 @@ export default function Contact() {
           <div className="space-y-4">
             <div className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
               <div className="p-3 bg-[#6C63FF]/10 text-[#6C63FF] rounded-xl"><Mail size={20} /></div>
-              <div><p className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">Email Address</p><p className="text-sm font-medium text-[#1E293B]">christeena.sabu@email.com</p></div>
+              <div><p className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">Email Address</p><p className="text-sm font-medium text-[#1E293B]">jschristeena.sabu@email.com</p></div>
             </div>
             <div className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
               <div className="p-3 bg-[#4ECDC4]/10 text-[#4ECDC4] rounded-xl"><Phone size={20} /></div>
-              <div><p className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">Phone Channel</p><p className="text-sm font-medium text-[#1E293B]">+91 98765 43210</p></div>
+              <div><p className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">Phone Channel</p><p className="text-sm font-medium text-[#1E293B]">+91 8075586264</p></div>
             </div>
             <div className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
               <div className="p-3 bg-[#A78BFA]/10 text-[#A78BFA] rounded-xl"><MapPin size={20} /></div>
